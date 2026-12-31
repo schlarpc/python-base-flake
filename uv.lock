@@ -281,7 +281,7 @@ wheels = [
 
 [[package]]
 name = "cruft"
-version = "2.16.0"
+version = "2.17.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -289,9 +289,9 @@ dependencies = [
     { name = "gitpython" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d1/7e/0e20012f2aa156e5d6a70483a8d90accb7ed4966dddb0c58987d9f6eba12/cruft-2.16.0.tar.gz", hash = "sha256:184662853fbc1c16c0137fe0e9444e0cbe95e40362f5ebb2d9fae33d9223e73f", size = 678333, upload-time = "2024-12-25T14:08:09.46Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cf/35/ef52fed20130fc0618b3e853c103e3cca78f1dbf7b809aadb484791056e5/cruft-2.17.0.tar.gz", hash = "sha256:47ee1ac48d4a6b49e805ca27f6506fba98670709be1ed6de6de661d1e7a45e27", size = 695502, upload-time = "2026-12-27T02:00:24.625Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c9/76/1e88cda6ba47b593fcea24acce8070bb7cc5780c49f828b7b47c212bf62c/cruft-2.16.0-py3-none-any.whl", hash = "sha256:96adb81f814300a9db0fca690eaa063547f5d3c25f486ac0a366cf8da5cdfb79", size = 26635, upload-time = "2024-12-25T14:08:07.395Z" },
+    { url = "https://files.pythonhosted.org/packages/c1/2b/8ce069c89f882ebd8a2f76653738ff375ab74acb7a1e5831868307f8a1c9/cruft-2.17.0-py3-none-any.whl", hash = "sha256:163211c86198f43ac0712697a10b52504446a15fa248a1792395fbb06ad169a6", size = 32722, upload-time = "2026-12-27T02:00:23.758Z" },
 ]
 
 [package.optional-dependencies]
@@ -713,7 +713,7 @@ dev = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "cruft", extras = ["pyproject"], specifier = ">=2.16.0" },
+    { name = "cruft", extras = ["pyproject"], specifier = ">=2.17.0" },
     { name = "mypy", specifier = ">=2.5.0" },
     { name = "myst-parser", specifier = ">=5.2.1" },
     { name = "pytest", specifier = ">=9.2.0" },
