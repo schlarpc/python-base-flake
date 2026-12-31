@@ -14,7 +14,7 @@ build-backend = "hatchling.build"
 
 [dependency-groups]
 dev = [
-    "cruft[pyproject]>=2.16.0",
+    "cruft[pyproject]>=2.17.0",
     "mypy>=2.5.0",
     "myst-parser>=5.2.1",
     "pytest>=9.2.0",
